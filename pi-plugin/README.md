@@ -1,6 +1,6 @@
 # Pi Roam Voice
 
-Development bridge for a dedicated Home Assistant voice session. The server and worker run in Pi Roam. No separate daemon or browser sign-in is needed. The Python integration in this branch still targets Hermes; do not install it as Pi Roam Voice yet.
+Development bridge for a dedicated Home Assistant voice session. The server and worker run in Pi Roam. No separate daemon or browser sign-in is needed. See the repository README for Home Assistant setup.
 
 ## Isolated test
 

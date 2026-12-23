@@ -1,0 +1,6 @@
+"""Pi Roam Voice settings."""
+
+DOMAIN = "pi_roam"
+DIAGNOSTICS_SCAN_INTERVAL_SECONDS = 60
+ERROR_CATEGORY_AUTH = "auth"
+ERROR_CATEGORY_UNREACHABLE = "unreachable"

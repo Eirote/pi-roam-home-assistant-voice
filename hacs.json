@@ -1,7 +1,1 @@
-{
-  "name": "Hermes Agent",
-  "render_readme": true,
-  "domains": ["conversation", "sensor", "binary_sensor"],
-  "iot_class": "local_polling",
-  "homeassistant": "2024.12.0"
-}
+{"name":"Pi Roam Voice", "render_readme":true, "homeassistant":"2025.9.4"}

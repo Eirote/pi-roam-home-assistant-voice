@@ -1,0 +1,84 @@
+{
+  "title": "Pi Roam Voice",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Pi Roam Voice",
+        "description": "Gib die Serveradresse und das Sprach-Token ein. Alle Nutzer dieses Agenten teilen sich einen dauerhaften Gesprächsverlauf.",
+        "data": {
+          "url": "Serveradresse (HTTPS)",
+          "token": "Sprach-Token"
+        }
+      },
+      "reconfigure": {
+        "title": "Pi Roam Voice",
+        "description": "Gib die Serveradresse und das Sprach-Token ein. Alle Nutzer dieses Agenten teilen sich einen dauerhaften Gesprächsverlauf.",
+        "data": {
+          "url": "Serveradresse (HTTPS)",
+          "token": "Sprach-Token"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Ungültiges Sprach-Token.",
+      "cannot_connect": "Sprachbrücke nicht erreichbar. Prüfe Adresse und Zertifikat.",
+      "invalid_url": "Verwende HTTPS ohne Pfad. HTTP ist nur lokal auf demselben Gerät erlaubt.",
+      "unsupported": "Nicht unterstützte Version der Sprachbrücke."
+    },
+    "abort": {
+      "already_configured": "Bereits eingerichtet.",
+      "reconfigure_successful": "Konfiguration aktualisiert."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "follow_up": "Erneut zuhören"
+        }
+      }
+    }
+  },
+  "selector": {
+    "follow_up": {
+      "options": {
+        "off": "Nie",
+        "always": "Immer",
+        "auto": "Nach einer Frage"
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "api_connectivity": {
+        "name": "API-Verbindung"
+      },
+      "processing_conversation": {
+        "name": "Gespräch wird verarbeitet"
+      }
+    },
+    "sensor": {
+      "api_latency": {
+        "name": "API-Latenz"
+      },
+      "last_successful_connection": {
+        "name": "Letzte erfolgreiche Verbindung"
+      },
+      "active_conversation_requests": {
+        "name": "Aktive Anfragen"
+      },
+      "last_conversation_duration": {
+        "name": "Dauer der letzten Anfrage"
+      },
+      "last_conversation_result": {
+        "name": "Ergebnis der letzten Anfrage",
+        "state": {
+          "completed": "Abgeschlossen",
+          "partial": "Unvollständig",
+          "failed": "Fehlgeschlagen",
+          "cancelled": "Abgebrochen"
+        }
+      }
+    }
+  }
+}
