@@ -1,0 +1,27 @@
+name: Validate Home Assistant integration
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  hacs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: hacs/action@main
+        with:
+          category: integration
+  runtime:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        include:
+          - python: '3.13'
+            requirements: requirements-test-ha.txt
+          - python: '3.14'
+            requirements: requirements-test-ha-modern.txt
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install -r ${{ matrix.requirements }}
+      - run: python -m pytest -q
