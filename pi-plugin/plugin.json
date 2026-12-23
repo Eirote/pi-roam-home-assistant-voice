@@ -1,0 +1,7 @@
+{
+	"name": "eirote.voice",
+	"version": "0.1.0",
+	"title": "Pi Roam Voice",
+	"description": "Send authenticated voice turns to one dedicated assistant session.",
+	"requires": ["pi.harness"]
+}
