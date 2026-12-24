@@ -1,6 +1,6 @@
 # Changelog
 
-## [0.1.0] - Pi Roam Voice (unreleased)
+## [0.1.0] - Pi Roam Voice
 
 - Add a Pi Roam plugin with authenticated, session-bound voice submissions.
 - Replace the Hermes backend with Pi Roam Voice v1 and add a native Assist agent, speech cleanup, follow-up options, diagnostics and German and English configuration.

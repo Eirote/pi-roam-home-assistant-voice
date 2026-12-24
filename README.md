@@ -2,7 +2,7 @@
 
 Connect Home Assistant Assist to a persistent Pi Roam session. Home Assistant handles wake words, speech recognition and speech output. The Pi Roam plugin receives text and returns the final answer. No separate bridge service is required.
 
-**Development preview, not a published release.** This repository contains two independently installed components. HACS installs only the Home Assistant integration, not the Pi Roam plugin.
+**Install through HACS as a custom repository.** This repository contains two independently installed components. HACS installs only the Home Assistant integration, not the Pi Roam plugin.
 
 ## 1. Prepare Pi Roam
 
@@ -14,8 +14,8 @@ Install the repository root as a Pi Roam plugin source. Follow the [bridge setup
 
 Requires Home Assistant Core 2025.9.4 or later. Back up your configuration first.
 
-- **Development checkout:** Copy `custom_components/pi_roam/` to `/config/custom_components/pi_roam/`, including translations and brand assets. Do not copy the repository root. Restart Home Assistant when convenient.
-- **HACS, once published:** Add `https://github.com/Eirote/pi-roam-voice` as a custom **Integration** repository. Verify that HACS shows **Pi Roam Voice**, not Hermes, before installing. Restart Home Assistant after installation.
+- **Manual installation:** Copy `custom_components/pi_roam/` to `/config/custom_components/pi_roam/`, including translations and brand assets. Do not copy the repository root. Restart Home Assistant when convenient.
+- **HACS:** Add `https://github.com/Eirote/pi-roam-voice` as a custom **Integration** repository. Verify that HACS shows **Pi Roam Voice**, not Hermes, before installing. Restart Home Assistant after installation.
 
 In **Settings → Devices & services → Add integration**, select **Pi Roam Voice**. Enter the Pi Roam server origin (e.g. `https://pi.example.org`, no path) and the dedicated voice token. The certificate must be trusted by Home Assistant. HTTP is accepted only for loopback testing; `localhost` refers to Home Assistant's own network namespace, not another host or container. Redirects are rejected. Use **Reconfigure** to rotate the token.
 

@@ -9,6 +9,8 @@ jobs:
       - uses: hacs/action@main
         with:
           category: integration
+          # Custom repository only: no HACS directory submission.
+          ignore: "issues topics"
   runtime:
     runs-on: ubuntu-latest
     strategy:
