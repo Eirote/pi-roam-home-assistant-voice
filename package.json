@@ -2,7 +2,7 @@
 	"exports": {
 		"./pi-plugin/contract": "./pi-plugin/contract.ts"
 	},
-	"name": "@eirote/pi-roam-voice",
+	"name": "@eirote/pi-roam-home-assistant-voice",
 	"version": "0.1.0",
 	"private": true,
 	"type": "module",
